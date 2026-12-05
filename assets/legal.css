@@ -94,6 +94,10 @@ h1, h2, h3 { font-family: var(--f-title); font-weight: 700; color: var(--text-pr
 .table tr:last-child td { border-bottom: none; }
 .table td:first-child { color: var(--text-primary); font-weight: 600; }
 
+/* Adresses et noms techniques (documentation du connecteur) */
+.doc code { font-family: var(--f-mono); font-size: 0.9em; background: var(--input); color: var(--text-primary); padding: 1px 6px; border-radius: 4px; overflow-wrap: anywhere; }
+.lang-switch { font-size: 15px; }
+
 /* Information à compléter avant publication */
 .todo { background: color-mix(in srgb, var(--warning) 14%, transparent); color: var(--warning); font-weight: 600; padding: 1px 6px; border-radius: 4px; }
 

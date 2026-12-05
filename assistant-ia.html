@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Connecteur pour assistant IA — OAXY TPRM</title>
+<meta name="description" content="Connecter Claude, ChatGPT ou un autre assistant compatible MCP à OAXY TPRM : installation, outils disponibles, autorisations, données et support.">
+<link rel="canonical" href="https://www.oaxy.fr/assistant-ia">
+<link rel="alternate" hreflang="fr" href="https://www.oaxy.fr/assistant-ia">
+<link rel="alternate" hreflang="en" href="https://www.oaxy.fr/ai-assistant">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@800&family=Sora:wght@700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/legal.css">
+</head>
+<body>
+<header class="nav band">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="OAXY TPRM, accueil">
+      <img src="assets/logo.svg" alt="" width="30" height="30">
+      <span class="wordmark">OAXY</span>
+      <span class="wordmark-tag">TPRM</span>
+    </a>
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="/">Accueil</a>
+      <a class="btn btn--primary" href="mailto:contact@oaxy.fr?subject=Connecteur%20IA">Nous écrire</a>
+    </nav>
+  </div>
+</header>
+
+<main class="band">
+  <article class="doc">
+    <header class="doc-head">
+      <span class="eyebrow">Documentation</span>
+      <h1>Connecteur pour assistant IA</h1>
+      <p class="updated">Dernière mise à jour : 5 décembre 2026</p>
+      <p class="intro">Interrogez OAXY TPRM depuis votre propre assistant (Claude, ChatGPT ou tout client compatible MCP) : registre des fournisseurs, évaluations, exigences, exceptions, remédiations et risques. OAXY TPRM n’intègre aucune IA : c’est votre assistant qui lit vos données, avec l’accès que vous lui accordez.</p>
+      <p class="lang-switch"><a href="/ai-assistant" hreflang="en" lang="en">Read in English</a></p>
+    </header>
+
+    <aside class="essentials" aria-labelledby="t-essentiel">
+      <h2 id="t-essentiel">L’essentiel</h2>
+      <ul>
+        <li><span>Adresse du connecteur : <code>https://api.oaxy.fr/mcp</code></span></li>
+        <li>Réservé aux utilisateurs d’OAXY TPRM : vous vous connectez avec votre compte, et l’assistant ne voit que ce que vous voyez.</li>
+        <li>Lecture seule par défaut. Les modifications sont une option à cocher, et chacune est soumise à votre confirmation. Rien ne peut être supprimé.</li>
+        <li>Vous pouvez déconnecter l’assistant à tout moment ; vos administrateurs aussi.</li>
+      </ul>
+    </aside>
+
+    <nav class="toc" aria-label="Sommaire">
+      <p>Sommaire</p>
+      <ol>
+        <li><a href="#installer">Installer le connecteur</a></li>
+        <li><a href="#autoriser">Autoriser l’accès</a></li>
+        <li><a href="#exemples">Exemples de questions</a></li>
+        <li><a href="#outils">Outils disponibles</a></li>
+        <li><a href="#modifications">Modifications et confirmation</a></li>
+        <li><a href="#deconnecter">Déconnecter, administrer</a></li>
+        <li><a href="#consultants">Consultants en accès géré</a></li>
+        <li><a href="#donnees">Données et sécurité</a></li>
+        <li><a href="#depannage">Dépannage</a></li>
+        <li><a href="#support">Support</a></li>
+      </ol>
+    </nav>
+
+    <section id="installer" aria-labelledby="t-installer">
+      <h2 id="t-installer">1. Installer le connecteur</h2>
+      <p>Il vous faut un compte OAXY TPRM. L’adresse du connecteur est aussi affichée dans OAXY TPRM, Paramètres › Assistants IA.</p>
+      <ul>
+        <li><b>Claude</b> : Paramètres › Connecteurs › ajouter un connecteur personnalisé, avec l’adresse <code>https://api.oaxy.fr/mcp</code>. Sur les offres Team et Enterprise, un propriétaire de l’organisation l’ajoute d’abord pour tous.</li>
+        <li><b>ChatGPT</b> : en mode développeur, créer une application avec la même adresse.</li>
+        <li><b>Autre assistant compatible MCP</b> : ajouter un serveur MCP distant (HTTP) avec cette adresse. L’authentification se fait par OAuth : rien à copier d’autre.</li>
+      </ul>
+    </section>
+
+    <section id="autoriser" aria-labelledby="t-autoriser">
+      <h2 id="t-autoriser">2. Autoriser l’accès</h2>
+      <p>À la première utilisation, l’assistant ouvre une page d’OAXY TPRM (<code>app.oaxy.fr/connect</code>) :</p>
+      <ol>
+        <li>connectez-vous si besoin, avec votre mot de passe, la double authentification ou la connexion unique (SSO) de votre entreprise ;</li>
+        <li>vérifiez le nom de l’application et le domaine vers lequel vous serez renvoyé ;</li>
+        <li>cochez, si vous le souhaitez, « Autoriser aussi les modifications » (case absente pour un compte en lecture seule) ;</li>
+        <li>autorisez ou refusez.</li>
+      </ol>
+      <p>L’assistant agit ensuite en votre nom, avec vos droits : vos rôles et les règles de votre entreprise s’appliquent comme dans l’application.</p>
+    </section>
+
+    <section id="exemples" aria-labelledby="t-exemples">
+      <h2 id="t-exemples">3. Exemples de questions</h2>
+      <ul>
+        <li>« Quels fournisseurs critiques ont une réévaluation en retard ? »</li>
+        <li>« Résume l’évaluation du fournisseur Nimbalto : écarts, réponses vagues, exigences non conformes. »</li>
+        <li>« Quelles exceptions arrivent à échéance dans les 30 jours ? »</li>
+        <li>« Compare les réponses de ce fournisseur à sa documentation publique et signale les divergences. »</li>
+        <li>« Crée une action de remédiation pour l’exigence ACC-02 de cette évaluation. » (avec les modifications autorisées)</li>
+      </ul>
+    </section>
+
+    <section id="outils" aria-labelledby="t-outils">
+      <h2 id="t-outils">4. Outils disponibles</h2>
+      <h3>Lecture</h3>
+      <div class="table-card">
+        <table class="table">
+          <thead><tr><th scope="col">Outil</th><th scope="col">Contenu</th></tr></thead>
+          <tbody>
+            <tr><td><code>get_dashboard</code></td><td>Chiffres clés, listes à traiter, écarts fréquents, synthèse DORA</td></tr>
+            <tr><td><code>search</code>, <code>fetch</code></td><td>Recherche dans le registre, puis lecture d’un élément</td></tr>
+            <tr><td><code>list_vendors</code>, <code>get_vendor</code></td><td>Registre des fournisseurs et fiche complète (dont les métadonnées des documents)</td></tr>
+            <tr><td><code>list_assessments</code>, <code>get_assessment</code></td><td>Évaluations, réponses question par question, réponse attendue, conformité par exigence</td></tr>
+            <tr><td><code>list_exceptions</code>, <code>list_remediations</code>, <code>list_risks</code></td><td>Exceptions, actions de remédiation, registre des risques</td></tr>
+            <tr><td><code>list_subcontractors</code></td><td>Sous-traitants déclarés par les fournisseurs</td></tr>
+            <tr><td><code>list_frameworks</code>, <code>get_framework</code>, <code>get_requirement</code></td><td>Référentiels et exigences, avec les fournisseurs conformes ou en écart</td></tr>
+            <tr><td><code>get_vendor_form</code>, <code>list_questionnaires</code></td><td>Catégories, critères de tiering, statuts ; questionnaires disponibles</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Modifications (si vous les avez autorisées)</h3>
+      <div class="table-card">
+        <table class="table">
+          <thead><tr><th scope="col">Outil</th><th scope="col">Action</th></tr></thead>
+          <tbody>
+            <tr><td><code>create_vendor</code>, <code>update_vendor</code></td><td>Créer un fournisseur, en modifier certains champs</td></tr>
+            <tr><td><code>add_vendor_note</code></td><td>Ajouter une note de l’équipe sur un fournisseur</td></tr>
+            <tr><td><code>save_requirement_analysis</code></td><td>Enregistrer l’analyse d’une exigence (statut, justification)</td></tr>
+            <tr><td><code>create_remediation</code>, <code>create_exception</code></td><td>Demander une remédiation au fournisseur, demander une exception</td></tr>
+            <tr><td><code>change_status</code></td><td>Changer le statut d’une évaluation, d’une exception ou d’une remédiation</td></tr>
+            <tr><td><code>answer_questionnaire</code></td><td>Saisir des réponses internes sourcées, jamais visibles du fournisseur</td></tr>
+            <tr><td><code>launch_assessment</code></td><td>Envoyer un questionnaire à un fournisseur</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Chaque élément renvoyé porte l’adresse de sa page dans OAXY TPRM, pour vérifier à la source.</p>
+    </section>
+
+    <section id="modifications" aria-labelledby="t-modifications">
+      <h2 id="t-modifications">5. Modifications et confirmation</h2>
+      <ul>
+        <li>Un outil de modification ne change rien au premier appel : il renvoie un aperçu et un code de confirmation, valable 10 minutes. L’assistant vous montre l’aperçu et n’applique le changement qu’après votre accord explicite.</li>
+        <li>Les mêmes contrôles que dans l’application s’appliquent : une décision réservée aux administrateurs reste refusée aux autres utilisateurs.</li>
+        <li>Chaque modification apparaît dans le journal d’activité de votre entreprise, à votre nom.</li>
+        <li>Aucun outil ne supprime de données, et le lien sécurisé d’un questionnaire n’est jamais transmis à l’assistant.</li>
+      </ul>
+    </section>
+
+    <section id="deconnecter" aria-labelledby="t-deconnecter">
+      <h2 id="t-deconnecter">6. Déconnecter, administrer</h2>
+      <ul>
+        <li><b>Vous</b> : OAXY TPRM › Paramètres › Assistants IA liste vos connexions et leur dernière utilisation ; « Déconnecter » coupe l’accès immédiatement.</li>
+        <li><b>Vos administrateurs</b> : Administration › Assistants IA liste toutes les connexions de l’entreprise, permet de les déconnecter, et de désactiver les assistants IA pour toute l’entreprise.</li>
+        <li>Un compte désactivé ou une entreprise suspendue perd l’accès aussitôt.</li>
+      </ul>
+    </section>
+
+    <section id="consultants" aria-labelledby="t-consultants">
+      <h2 id="t-consultants">7. Consultants en accès géré</h2>
+      <p>Lorsqu’une entreprise confie son TPRM à OAXY, elle autorise nommément un consultant. Celui-ci connecte son assistant à chaque client par une adresse propre à ce client, affichée sur sa page « Mes clients » : un connecteur par client, sans risque de travailler dans le mauvais espace. Il a les droits de son niveau d’accès, et le connecteur s’arrête dès que le client retire l’accès ou désactive les assistants IA.</p>
+    </section>
+
+    <section id="donnees" aria-labelledby="t-donnees">
+      <h2 id="t-donnees">8. Données et sécurité</h2>
+      <ul>
+        <li>Les informations que l’assistant consulte lui sont transmises, puis traitées par son éditeur (Anthropic, OpenAI…) selon ses propres conditions, choisies par votre entreprise ou par vous.</li>
+        <li>OAXY reçoit seulement les demandes de l’assistant (l’outil appelé et ses paramètres), comme toute requête à l’application. Il ne reçoit pas vos conversations.</li>
+        <li>Accès par OAuth 2.1 avec PKCE : vous ne donnez jamais votre mot de passe à l’assistant. Jetons stockés sous forme d’empreinte, valables 1 heure (30 jours pour le renouvellement), limités au connecteur : ils n’ouvrent pas l’application.</li>
+        <li>Détails : <a href="/confidentialite#assistants">politique de confidentialité</a> et <a href="/securite">centre de confiance</a>.</li>
+      </ul>
+    </section>
+
+    <section id="depannage" aria-labelledby="t-depannage">
+      <h2 id="t-depannage">9. Dépannage</h2>
+      <ul>
+        <li><b>La connexion est refusée</b> : votre administrateur a peut-être désactivé les assistants IA (Administration › Assistants IA), ou votre compte n’a pas accès au module.</li>
+        <li><b>Aucun outil de modification</b> : la case « Autoriser aussi les modifications » n’était pas cochée, ou votre compte est en lecture seule. Déconnectez puis reconnectez l’assistant pour changer ce choix.</li>
+        <li><b>L’assistant ne répond plus après une longue période</b> : reconnectez le connecteur depuis votre assistant.</li>
+      </ul>
+    </section>
+
+    <section id="support" aria-labelledby="t-support">
+      <h2 id="t-support">10. Support</h2>
+      <p>Une question, un problème : <a href="mailto:contact@oaxy.fr?subject=Connecteur%20IA">contact@oaxy.fr</a>. Éditeur : OAXY Consulting, Paris (voir les <a href="/mentions-legales">mentions légales</a>).</p>
+    </section>
+  </article>
+</main>
+
+<footer class="footer band">
+  <div class="wrap">
+    <span>© 2026 OAXY Consulting · Paris</span>
+    <nav aria-label="Informations légales">
+      <a href="/securite">Sécurité</a>
+      <a href="/assistant-ia" aria-current="page">Assistant IA</a>
+      <a href="/mentions-legales">Mentions légales</a>
+      <a href="/confidentialite">Confidentialité</a>
+      <a href="/conditions">Conditions d’utilisation</a>
+      <a href="mailto:contact@oaxy.fr">contact@oaxy.fr</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

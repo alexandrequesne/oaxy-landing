@@ -6,6 +6,8 @@
 <title>Politique de confidentialité — OAXY</title>
 <meta name="description" content="Comment OAXY Consulting traite les données personnelles sur le site oaxy.fr et dans la plateforme OAXY TPRM : finalités, durées, prestataires, sécurité, droits.">
 <link rel="canonical" href="https://www.oaxy.fr/confidentialite">
+<link rel="alternate" hreflang="fr" href="https://www.oaxy.fr/confidentialite">
+<link rel="alternate" hreflang="en" href="https://www.oaxy.fr/privacy">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -35,8 +37,9 @@
     <header class="doc-head">
       <span class="eyebrow">Données personnelles</span>
       <h1>Politique de confidentialité</h1>
-      <p class="updated">Dernière mise à jour : 29 octobre 2026</p>
+      <p class="updated">Dernière mise à jour : 5 décembre 2026</p>
       <p class="intro">Cette politique explique quelles données personnelles OAXY Consulting traite sur le site oaxy.fr et dans la plateforme OAXY TPRM, pourquoi, combien de temps, avec quels prestataires, et comment exercer vos droits.</p>
+      <p class="lang-switch"><a href="/privacy" hreflang="en" lang="en">Read in English</a></p>
     </header>
 
     <aside class="essentials" aria-labelledby="t-essentiel">
@@ -46,7 +49,7 @@
         <li>Les données de la plateforme sont hébergées dans l’Union européenne (Amsterdam, Francfort, Paris).</li>
         <li>Dans la plateforme, OAXY agit pour le compte de son client : les données lui appartiennent, OAXY ne les utilise pour rien d’autre, ne les vend pas et ne les fait analyser par aucune IA.</li>
         <li>À la fin du contrat, le client peut exporter ses données ; elles sont ensuite supprimées sous 90 jours.</li>
-        <li>Une question, une demande d’accès ou de suppression : <a href="mailto:contact@oaxy.fr">contact@oaxy.fr</a>.</li>
+        <li><span>Une question, une demande d’accès ou de suppression : <a href="mailto:contact@oaxy.fr">contact@oaxy.fr</a>.</span></li>
       </ul>
     </aside>
 
@@ -118,6 +121,15 @@
         <li>La veille sur les fournisseurs ne transmet aucune donnée personnelle : elle consulte la configuration publique du domaine du fournisseur (DNS, certificat HTTPS) et télécharge des listes publiques (fuites de données connues, vulnérabilités exploitées, actualités cyber), rapprochées dans OAXY.</li>
       </ul>
 
+      <h3 id="assistants">Assistants IA connectés</h3>
+      <ul>
+        <li>Un utilisateur peut connecter son propre assistant (Claude, ChatGPT…) par le connecteur d’OAXY TPRM (voir la <a href="/assistant-ia">documentation du connecteur</a>). L’assistant n’accède qu’aux données de l’entreprise de l’utilisateur, avec ses droits, en lecture seule sauf si l’utilisateur autorise aussi les modifications.</li>
+        <li>OAXY reçoit les demandes de l’assistant (l’outil appelé et ses paramètres) et lui renvoie les données demandées. OAXY ne reçoit pas les conversations entre l’utilisateur et son assistant.</li>
+        <li>Les données renvoyées sont ensuite traitées par l’éditeur de l’assistant (Anthropic, OpenAI…) selon ses propres conditions, sous la responsabilité du client et de l’utilisateur qui l’ont choisi. Ces éditeurs ne sont pas des prestataires d’OAXY.</li>
+        <li>Pour chaque connexion, OAXY conserve l’application (nom déclaré et adresse de retour), l’utilisateur, les autorisations accordées, les dates de connexion et de dernière utilisation, et les jetons d’accès sous forme d’empreinte uniquement (accès valable 1 heure, renouvellement 30 jours). Les modifications faites par l’assistant figurent dans le journal d’activité, au nom de l’utilisateur.</li>
+        <li>L’utilisateur ou un administrateur du client peut révoquer la connexion à tout moment ; elle prend fin aussi avec le compte. Ces informations sont conservées pendant la durée du contrat, comme les autres données de la plateforme.</li>
+      </ul>
+
       <h3>Durée de conservation</h3>
       <p>Les données sont conservées pendant toute la durée du contrat. À son terme, le client peut exporter ses données ; elles sont ensuite <b>supprimées sous 90 jours</b>, y compris les documents. Les copies de sauvegarde sont effacées à l’issue de leur cycle de rotation.</p>
 
@@ -187,6 +199,7 @@
     <span>© 2026 OAXY Consulting · Paris</span>
     <nav aria-label="Informations légales">
       <a href="/securite">Sécurité</a>
+      <a href="/assistant-ia">Assistant IA</a>
       <a href="/mentions-legales">Mentions légales</a>
       <a href="/confidentialite" aria-current="page">Confidentialité</a>
       <a href="/conditions">Conditions d’utilisation</a>
