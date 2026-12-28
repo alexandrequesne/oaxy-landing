@@ -4,21 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>OAXY TPRM — Le risque fournisseurs, sous contrôle</title>
-<meta name="description" content="OAXY mène vos évaluations de fournisseurs de bout en bout, avec une plateforme qui vérifie ce que vos fournisseurs déclarent. DORA, NIS2, RGPD, AI Act.">
+<meta name="description" content="OAXY mène vos évaluations de fournisseurs de bout en bout, sur une plateforme qui confronte chaque réponse à vos exigences. DORA, NIS2, RGPD, AI Act, ISO 27001, IEC 62443.">
 <link rel="canonical" href="https://www.oaxy.fr/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.oaxy.fr/">
 <meta property="og:site_name" content="OAXY">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="OAXY TPRM — Le risque fournisseurs, sous contrôle">
-<meta property="og:description" content="Évaluations TPRM pilotées par un expert, outillées par l’IA. Pour les ETI régulées.">
+<meta property="og:description" content="Évaluations TPRM pilotées par un expert, sur une plateforme conçue en France. Pour les ETI régulées.">
 <meta property="og:image" content="https://www.oaxy.fr/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="627">
 <meta property="og:image:alt" content="OAXY TPRM — Le risque fournisseurs, sous contrôle.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="OAXY TPRM — Le risque fournisseurs, sous contrôle">
-<meta name="twitter:description" content="Évaluations TPRM pilotées par un expert, outillées par l’IA. Pour les ETI régulées.">
+<meta name="twitter:description" content="Évaluations TPRM pilotées par un expert, sur une plateforme conçue en France. Pour les ETI régulées.">
 <meta name="twitter:image" content="https://www.oaxy.fr/assets/og-image.png">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -28,8 +28,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@800&family=Sora:wght@600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Mono:wght@400;500&display=swap">
 <style>
-/* Mise en page : produit d'abord. Bandeau d'ouverture sombre aux couleurs du logo (noir, bleu électrique, citron),
-   captures réelles de l'application cadrées comme des fenêtres, grille de fonctionnalités, bandes sombres pour la sécurité et l'appel final. */
+/* Mise en page : produit d'abord. Ouverture claire avec une démonstration interactive du produit,
+   captures réelles de l'application sur données fictives, bandes claires alternées. */
 :root {
   --ink: #07070F;          /* fond sombre, noir du logo */
   --page: #FFFFFF;
@@ -110,55 +110,89 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 /* Ouverture */
 .hero { position: relative; overflow: hidden; background: var(--page); color: var(--text); }
 .hero::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(70% 60% at 50% 0%, var(--sky), transparent 75%); }
-.hero .wrap { position: relative; z-index: 1; padding-block: clamp(40px, 6vw, 80px) clamp(40px, 5vw, 72px); display: flex; flex-direction: column; gap: clamp(48px, 6vw, 72px); }
-.hero-top { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
-.hero-top > * { min-width: 0; }
-.hero h1 { color: var(--text); font-size: clamp(42px, 6.6vw, 84px); letter-spacing: -0.04em; line-height: 1.0; }
+.hero .wrap { position: relative; z-index: 1; padding-block: clamp(36px, 4.4vw, 60px) clamp(32px, 4vw, 56px); display: flex; flex-direction: column; gap: clamp(32px, 3.4vw, 44px); }
+.hero-top { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 22px; }
+.hero h1 { color: var(--text); font-size: clamp(38px, 5vw, 64px); letter-spacing: -0.04em; line-height: 1.05; }
 .hero h1 em { font-style: normal; background: linear-gradient(transparent 62%, rgba(198, 255, 0, 0.85) 62%, rgba(198, 255, 0, 0.85) 92%, transparent 92%); padding-inline: 4px; margin-inline: -4px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
-.hero-side { display: flex; flex-direction: column; gap: 26px; padding-bottom: 8px; }
-.hero-side p { color: var(--text-2); font-size: clamp(17px, 1.4vw, 19px); }
-.hero-side p b { color: var(--text); font-weight: 600; }
-.ctas { display: flex; flex-wrap: wrap; gap: 10px; }
+.hero-lead { color: var(--text-2); font-size: clamp(17px, 1.5vw, 20px); max-width: 60ch; text-wrap: balance; }
+.ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
 .assurances { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; color: var(--text-2); }
 .assurances li { display: inline-flex; align-items: center; gap: 7px; }
 .assurances svg { width: 15px; height: 15px; color: var(--accent); flex: none; }
 
-/* Illustration animée de l'ouverture : OAXY au centre, vos fournisseurs autour, leurs statuts qui évoluent */
-.orbit { position: relative; width: 100%; aspect-ratio: 1200 / 520; margin-inline: auto; }
-.orbit::after { content: ""; position: absolute; left: 50%; top: 50%; width: min(80%, 640px); aspect-ratio: 1; border-radius: 50%; pointer-events: none; }
-.orbit::after { transform: translate(-50%, -50%); background: repeating-radial-gradient(circle, transparent 0 63px, rgba(61,90,254,.10) 63px 64px);
-  -webkit-mask-image: radial-gradient(closest-side, #000 55%, transparent); mask-image: radial-gradient(closest-side, #000 55%, transparent); }
-.orbit-hub { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 3; width: 116px; height: 116px; border-radius: 50%; display: grid; place-items: center;
-  background: var(--page); border: 1px solid var(--line-2); box-shadow: 0 24px 60px -24px rgba(61,90,254,.45); }
-.orbit-hub img { width: 70px; height: 70px; }
-.orbit-hub::before, .orbit-hub::after { content: ""; position: absolute; inset: -1px; border-radius: 50%; border: 1px solid rgba(61,90,254,.35); animation: orbit-ring 3.6s ease-out infinite; }
-.orbit-hub::after { animation-delay: 1.8s; }
-@keyframes orbit-ring { from { transform: scale(1); opacity: .8; } to { transform: scale(2.3); opacity: 0; } }
-.orbit-hub span { position: absolute; top: calc(100% + 14px); left: 50%; transform: translateX(-50%); white-space: nowrap; font-family: var(--f-mono); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--text-3); }
-.wire { position: absolute; z-index: 1; height: 1px; transform-origin: 0 50%; pointer-events: none; font-style: normal;
-  background: linear-gradient(90deg, rgba(61,90,254,.45), rgba(61,90,254,.12)); }
-.wire b { position: absolute; top: -3px; left: 100%; width: 7px; height: 7px; border-radius: 99px; background: var(--accent); box-shadow: 0 0 0 4px rgba(61,90,254,.15);
-  animation: orbit-packet 3.4s cubic-bezier(.45,0,.25,1) infinite; animation-delay: calc(var(--i) * -0.57s); }
-@keyframes orbit-packet { 0% { left: 100%; opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { left: 0; opacity: 0; } }
-.vendor { position: absolute; left: var(--x); top: var(--y); z-index: 2; width: 244px; padding: 12px 14px; border-radius: 14px; display: flex; flex-direction: column; gap: 9px;
-  background: var(--page); border: 1px solid var(--line); box-shadow: 0 1px 2px rgba(10,15,31,.04), 0 16px 36px -18px rgba(31,45,120,.25);
-  transform: translate(-50%, -50%); animation: orbit-float 7s ease-in-out infinite; animation-delay: calc(var(--d) * -2); }
-@keyframes orbit-float { 0%, 100% { transform: translate(-50%, -50%); } 50% { transform: translate(-50%, calc(-50% - 7px)); } }
-.vendor-head { display: flex; align-items: center; gap: 10px; min-width: 0; }
-.vendor-ico { flex: none; width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center; background: var(--accent-soft); color: var(--accent); }
-.vendor-ico svg { width: 16px; height: 16px; }
-.vendor-head b { flex: 1; min-width: 0; font-size: 14px; font-weight: 600; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.vendor-head em { flex: none; font-style: normal; font-size: 11px; font-weight: 600; border-radius: 999px; padding: 2px 8px; }
-.vendor-head .t1 { color: var(--danger); background: color-mix(in srgb, var(--danger) 10%, transparent); }
-.vendor-head .t2 { color: var(--warning); background: color-mix(in srgb, var(--warning) 12%, transparent); }
-.status { display: grid; font-size: 12.5px; font-weight: 600; }
-.status span { grid-area: 1 / 1; display: inline-flex; align-items: center; gap: 7px; opacity: 0; animation: orbit-status 9s infinite; }
-.status span::before { content: ""; width: 7px; height: 7px; border-radius: 99px; background: currentColor; box-shadow: 0 0 0 3px color-mix(in srgb, currentColor 22%, transparent); }
-.status span:nth-child(1) { opacity: 1; animation-delay: calc(0s - var(--d)); }
-.status span:nth-child(2) { animation-delay: calc(3s - var(--d)); }
-.status span:nth-child(3) { animation-delay: calc(6s - var(--d)); }
-@keyframes orbit-status { 0% { opacity: 0; transform: translateY(4px); } 4% { opacity: 1; transform: none; } 30% { opacity: 1; } 33.33% { opacity: 0; } 100% { opacity: 0; } }
-.s-blue { color: var(--accent); } .s-violet { color: var(--violet); } .s-green { color: var(--success); } .s-red { color: var(--danger); } .s-amber { color: var(--warning); }
+/* Démonstration interactive de l'ouverture : quatre écrans d'OAXY TPRM recréés en HTML, joués automatiquement puis pilotés par le visiteur */
+.demo { background: linear-gradient(180deg, #DDE4FF 0%, #EEF1FF 100%); border: 1px solid rgba(61,90,254,.14); border-radius: 28px; padding: clamp(12px, 2.4vw, 32px); display: flex; flex-direction: column; gap: clamp(12px, 1.8vw, 22px); }
+.demo-bar { display: flex; align-items: center; gap: 12px; }
+.demo-tabs { flex: 1; min-width: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.demo-tab { position: relative; overflow: hidden; font: 600 15px/1.25 var(--f-body); color: var(--text-2); text-align: left; background: rgba(255,255,255,.55); border: 1px solid transparent; border-radius: 12px; padding: 12px 14px; cursor: pointer; transition: background-color .2s ease, color .2s ease; }
+.demo-tab:hover { background: rgba(255,255,255,.85); color: var(--text); }
+.demo-tab span { font: 500 12px/1 var(--f-mono); color: var(--accent); margin-right: 8px; }
+.demo-tab[aria-selected="true"] { background: #FFFFFF; color: var(--text); border-color: var(--line); box-shadow: 0 1px 2px rgba(10,15,31,.05); }
+.demo-tab i { position: absolute; left: 0; bottom: 0; height: 3px; width: 100%; background: var(--accent); transform: scaleX(0); transform-origin: 0 50%; }
+.demo-tab[aria-selected="true"] i { transform: scaleX(1); }
+.demo.is-playing .demo-tab[aria-selected="true"] i { animation: demo-progress var(--dur, 8s) linear both; }
+@keyframes demo-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.demo-toggle { flex: none; width: 44px; height: 44px; border-radius: 99px; display: grid; place-items: center; cursor: pointer; color: var(--text); background: #FFFFFF; border: 1px solid var(--line-2); }
+.demo-toggle:hover { border-color: var(--text); }
+.demo-toggle svg { width: 18px; height: 18px; }
+.demo-window { background: #F2F4F8; border: 1px solid var(--line-2); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow-lg); color: var(--text); font-size: 15px; line-height: 1.45; }
+.demo-chrome { display: flex; align-items: center; gap: 12px; padding: 12px 18px; background: #FFFFFF; border-bottom: 1px solid var(--line); }
+.demo-chrome img { width: 24px; height: 24px; }
+.demo-chrome b { font-weight: 600; }
+.demo-chrome small { margin-left: auto; font-size: 13px; color: var(--text-3); }
+.demo-stage { display: grid; }
+.scene { grid-area: 1 / 1; min-width: 0; padding: clamp(16px, 2.4vw, 28px); visibility: hidden; opacity: 0; transition: opacity .35s ease, visibility 0s linear .35s; display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 18px; align-content: start; }
+.scene.is-on { visibility: visible; opacity: 1; transition: opacity .35s ease; }
+.scene:focus-visible { outline-offset: -3px; }
+.panel { background: #FFFFFF; border: 1px solid var(--line); border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.panel-title { font-family: var(--f-body); font-size: 15px; font-weight: 600; letter-spacing: 0; line-height: 1.35; }
+.panel-sub { color: var(--text-3); font-size: 14px; }
+.opts { display: flex; flex-direction: column; gap: 6px; border: 0; margin: 0; padding: 0; min-width: 0; }
+.opts legend { padding: 0; margin-bottom: 6px; font-size: 14px; font-weight: 500; color: var(--text-2); }
+.opts > div { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { font: 500 14px/1.2 var(--f-body); color: var(--text); background: #FFFFFF; border: 1px solid var(--line-2); border-radius: 9px; padding: 9px 12px; cursor: pointer; text-align: left; transition: background-color .15s ease, border-color .15s ease, color .15s ease; }
+.chip:hover { border-color: var(--accent); }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
+.chip:disabled { cursor: default; opacity: .55; }
+.tier { display: flex; flex-direction: column; gap: 4px; border-radius: 12px; padding: 18px; background: color-mix(in srgb, var(--c) 9%, #FFFFFF); color: var(--c); transition: background-color .25s ease, color .25s ease; }
+.tier b { font: 700 34px/1.1 var(--f-title); letter-spacing: -.02em; }
+.tier span { font-weight: 600; }
+.kv { display: grid; gap: 10px; margin: 0; }
+.kv > div { display: flex; justify-content: space-between; gap: 14px; padding-top: 10px; border-top: 1px solid var(--line); }
+.kv > div:first-child { border-top: 0; padding-top: 0; }
+.kv dt { color: var(--text-3); font-size: 14px; flex: none; }
+.kv dd { margin: 0; text-align: right; font-weight: 500; }
+.answers { display: flex; flex-direction: column; gap: 6px; }
+.answer { width: 100%; font: inherit; text-align: left; color: inherit; cursor: pointer; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; align-items: center; background: #FFFFFF; border: 1px solid var(--line); border-radius: 11px; padding: 11px 14px; transition: border-color .15s ease, box-shadow .15s ease, opacity .3s ease, transform .3s ease; }
+.answer:hover { border-color: var(--accent); }
+.answer[aria-pressed="true"] { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.answer b { font-weight: 600; }
+.answer small { grid-column: 1; font-size: 14px; color: var(--text-3); }
+.answer .pill { grid-area: 1 / 2 / span 2; }
+.answer.is-pending { opacity: 0; transform: translateY(6px); }
+.pill--violet { --c: var(--violet); }
+.pill--warning { --c: var(--warning); }
+.choice { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.choice .chip { padding: 13px 14px; font-weight: 600; }
+.done { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: var(--text-2); }
+.done svg { flex: none; width: 20px; height: 20px; color: var(--success); }
+.ask { grid-column: 1 / -1; }
+.ask .panel { min-height: 100%; }
+.ask-log { flex: 1; display: flex; flex-direction: column; gap: 10px; min-height: 178px; }
+.ask-log .bubble { font-size: 15px; }
+.ask-log .bubble--ai { max-width: min(92%, 640px); }
+.ask-list { display: flex; flex-wrap: wrap; gap: 8px; border-top: 1px solid var(--line); padding-top: 14px; }
+.typing { display: inline-flex; gap: 5px; padding: 6px 2px; }
+.typing i { width: 7px; height: 7px; border-radius: 99px; background: var(--text-3); animation: demo-typing 1s ease-in-out infinite; }
+.typing i:nth-child(2) { animation-delay: .15s; } .typing i:nth-child(3) { animation-delay: .3s; }
+@keyframes demo-typing { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
+.demo-note { text-align: center; font-size: 14px; color: var(--text-2); }
+.feed { margin: 0 28px 28px; margin-top: auto; background: var(--page); border: 1px solid var(--line-2); border-radius: var(--r-md); box-shadow: var(--shadow); }
+.feed li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; align-items: center; padding: 13px 18px; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.4; }
+.feed li:first-child { border-top: 0; }
+.feed b { font-weight: 600; }
+.feed small { grid-column: 1; color: var(--text-3); font-size: 14px; }
+.feed .pill { grid-area: 1 / 2 / span 2; }
 
 /* Référentiels couverts */
 .frameworks-strip { padding-block: 36px; display: flex; align-items: center; justify-content: space-between; gap: 18px 40px; flex-wrap: wrap; }
@@ -294,15 +328,12 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .footer-bottom span { display: inline-flex; align-items: center; gap: 8px; }
 .footer-bottom i { width: 7px; height: 7px; border-radius: 99px; background: var(--accent); }
 
-@media (max-width: 1080px) {
-}
 @media (max-width: 960px) {
-  .orbit { aspect-ratio: 1200 / 680; }
-  .vendor { width: 200px; }
   .nav-links a:not(.btn):not(.login) { display: none; }
-  .hero-top, .split { grid-template-columns: minmax(0, 1fr); }
+  .split { grid-template-columns: minmax(0, 1fr); }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .bento { grid-template-columns: minmax(0, 1fr); }
+  .scene { grid-template-columns: minmax(0, 1fr); }
   .tile, .tile--4, .tile--2 { grid-column: auto; }
   .secu { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer-top { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -318,19 +349,19 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
   .field:nth-last-child(-n+3) { border-bottom: 1px solid var(--line); }
   .field:last-child { border-bottom: 0; }
   .footer-top { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-  .orbit { aspect-ratio: 1 / 1.2; }
-  .vendor { left: var(--mx); top: var(--my); width: 158px; padding: 9px 10px; gap: 6px; }
-  .vendor[data-mobile="off"] { display: none; }
-  .vendor-ico { width: 22px; height: 22px; } .vendor-ico svg { width: 13px; height: 13px; }
-  .vendor-head { gap: 7px; } .vendor-head b { font-size: 12px; } .vendor-head em { display: none; }
-  .status { font-size: 11px; }
-  .orbit-hub { width: 88px; height: 88px; } .orbit-hub img { width: 52px; height: 52px; }
+  .demo { border-radius: 20px; }
+  .demo-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .demo-chrome .panel-sub { display: none; }
+  .choice { grid-template-columns: minmax(0, 1fr); }
+  .kv > div { flex-direction: column; gap: 2px; } .kv dd { text-align: left; }
+  .answer, .feed li { grid-template-columns: minmax(0, 1fr); } .answer .pill, .feed .pill { grid-area: auto; justify-self: start; margin-top: 4px; }
+  .feed { margin-inline: 22px; margin-bottom: 22px; }
   .tile-copy { padding: 22px 22px 18px; }
   .tile-visual { padding-left: 22px; }
   .mock, .chat { margin-inline: 22px; margin-bottom: 22px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } .btn:hover { transform: none; }
-  .orbit-hub::before, .orbit-hub::after, .wire b, .vendor, .status span { animation: none; } }
+  .scene, .answer { transition: none; } .typing i { animation: none; } }
 </style>
 </head>
 <body>
@@ -349,12 +380,8 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
   <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
   <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
   <symbol id="i-file" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14 3v5h5M10 13h6M10 17h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
-  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .6-8A6 6 0 0 0 6.2 9.3 4.4 4.4 0 0 0 7 18z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
-  <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 10h18M7 15h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
-  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.5 19c1-3.2 3.4-5 6.5-5s5.5 1.8 6.5 5M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.3c1.7.6 2.9 2.2 3.5 4.7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
-  <symbol id="i-server" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="4" y="13" width="16" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 7.5h.01M8 16.5h.01" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
-  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
-  <symbol id="i-app" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5.5v13M16 5.5v13" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
 </svg>
 
 <header class="nav band">
@@ -379,62 +406,114 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
   <section class="hero band" aria-labelledby="hero-title">
     <div class="wrap">
       <div class="hero-top">
-        <div>
-          <h1 id="hero-title">Le risque fournisseurs, <em>sous contrôle.</em></h1>
+        <h1 id="hero-title">Le risque fournisseurs, <em>sous contrôle.</em></h1>
+        <p class="hero-lead">Un expert mène vos évaluations de fournisseurs, sur une plateforme qui confronte chaque réponse à vos exigences.</p>
+        <div class="ctas">
+          <a class="btn btn--lime" href="mailto:contact@oaxy.fr?subject=OAXY%20TPRM%20%E2%80%94%20%C3%A9change">Parler de vos fournisseurs critiques<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--ghost" href="#plateforme">Découvrir la plateforme</a>
         </div>
-        <div class="hero-side">
-          <p><b>Évaluations TPRM pilotées par un expert, outillées par l’IA.</b> OAXY mène vos évaluations de fournisseurs de bout en bout, avec une plateforme qui vérifie ce que vos fournisseurs déclarent.</p>
-          <div class="ctas">
-            <a class="btn btn--lime" href="mailto:contact@oaxy.fr?subject=OAXY%20TPRM%20%E2%80%94%20%C3%A9change">Parler de vos fournisseurs critiques<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-            <a class="btn btn--ghost" href="#plateforme">Découvrir la plateforme</a>
-          </div>
-          <ul class="assurances" aria-label="Garanties">
-            <li><svg aria-hidden="true"><use href="#i-pin"/></svg>Conçu en France, 100 % de vos données hébergées dans l’UE</li>
-          </ul>
-        </div>
+        <ul class="assurances" aria-label="Garanties">
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg>Conçu en France, 100 % de vos données hébergées dans l’UE</li>
+        </ul>
       </div>
 
-      <div class="orbit" data-orbit role="img" aria-label="Illustration : OAXY au centre de votre programme TPRM, relié à vos fournisseurs. Leurs statuts évoluent : questionnaire envoyé, réponses reçues, écart détecté, exception acceptée, alerte chez un sous-traitant, risque créé.">
-        <div class="orbit-hub" aria-hidden="true"><img src="assets/logo.svg" alt="" width="70" height="70"><span>Votre programme TPRM</span></div>
-        <div aria-hidden="true">
-        <div class="vendor" style="--x:15%;--y:18%;--d:0s;--mx:27%;--my:11%">
-          <div class="vendor-head"><span class="vendor-ico"><svg><use href="#i-cloud"/></svg></span><b>Hébergeur cloud</b><em class="t1">Tier 1</em></div>
-          <div class="status"><span class="s-blue">Questionnaire envoyé</span><span class="s-violet">Réponses reçues</span><span class="s-green">Conforme</span></div>
+      <div class="demo" data-demo role="region" aria-label="Démonstration interactive d’OAXY TPRM, données fictives">
+        <div class="demo-bar">
+          <div class="demo-tabs" role="tablist" aria-label="Étapes de la démonstration">
+            <button class="demo-tab" type="button" role="tab" id="demo-t1" aria-controls="demo-s1" aria-selected="true"><span>1</span>Classer<i></i></button>
+            <button class="demo-tab" type="button" role="tab" id="demo-t2" aria-controls="demo-s2" aria-selected="false" tabindex="-1"><span>2</span>Analyser<i></i></button>
+            <button class="demo-tab" type="button" role="tab" id="demo-t3" aria-controls="demo-s3" aria-selected="false" tabindex="-1"><span>3</span>Décider<i></i></button>
+            <button class="demo-tab" type="button" role="tab" id="demo-t4" aria-controls="demo-s4" aria-selected="false" tabindex="-1"><span>4</span>Interroger<i></i></button>
+          </div>
+          <button class="demo-toggle" type="button" data-toggle aria-label="Lire la démonstration" hidden><svg aria-hidden="true"><use href="#i-play"/></svg></button>
         </div>
-        <div class="vendor" style="--x:12%;--y:66%;--d:0.7s;--mx:27%;--my:89%">
-          <div class="vendor-head"><span class="vendor-ico"><svg><use href="#i-users"/></svg></span><b>Logiciel de paie</b><em class="t2">Tier 2</em></div>
-          <div class="status"><span class="s-blue">Relance automatique</span><span class="s-violet">Réponses reçues</span><span class="s-red">Écart détecté</span></div>
+        <div class="demo-window">
+          <div class="demo-chrome"><img src="assets/logo.svg" alt="" width="24" height="24"><b>Paylume</b><span class="panel-sub">Prestataire de paiement</span><small>Données fictives</small></div>
+          <div class="demo-stage">
+
+            <div class="scene is-on" role="tabpanel" id="demo-s1" aria-labelledby="demo-t1" tabindex="0">
+              <div class="panel">
+                <h2 class="panel-title">Que fait ce fournisseur pour vous ?</h2>
+                <fieldset class="opts" data-crit><legend>Données confiées</legend><div>
+                  <button class="chip" type="button" data-tier="3" aria-pressed="true">Aucune</button><button class="chip" type="button" data-tier="2" aria-pressed="false">Personnelles</button><button class="chip" type="button" data-tier="1" aria-pressed="false">Sensibles</button></div></fieldset>
+                <fieldset class="opts" data-crit><legend>Criticité du service</legend><div>
+                  <button class="chip" type="button" data-tier="3" aria-pressed="true">Faible</button><button class="chip" type="button" data-tier="2" aria-pressed="false">Moyenne</button><button class="chip" type="button" data-tier="1" aria-pressed="false">Critique</button></div></fieldset>
+                <fieldset class="opts" data-crit><legend>Usage de l’IA</legend><div>
+                  <button class="chip" type="button" data-tier="3" aria-pressed="true">Aucun</button><button class="chip" type="button" data-tier="2" aria-pressed="false">Sans vos données</button><button class="chip" type="button" data-tier="1" aria-pressed="false">Entraînée sur vos données</button></div></fieldset>
+              </div>
+              <div class="panel">
+                <div class="tier" data-tierbox style="--c:var(--success)"><b data-tiername>Tier 3</b><span data-tierlabel>Standard</span></div>
+                <dl class="kv">
+                  <div><dt>Questionnaire</dt><dd data-tierq>Allégé</dd></div>
+                  <div><dt>Réévaluation</dt><dd data-tierr>Tous les 3 ans</dd></div>
+                </dl>
+                <p class="panel-sub">Le critère le plus risqué fixe le niveau. La grille se modifie.</p>
+              </div>
+            </div>
+
+            <div class="scene" role="tabpanel" id="demo-s2" aria-labelledby="demo-t2" tabindex="0">
+              <div class="answers" data-answers>
+                <button class="answer" type="button" aria-pressed="false" data-expected="Oui" data-req="ISO 27001 A.8.13, sauvegardes" data-next="Rien à faire : la preuve est jointe à l’évaluation."><b>Restauration testée chaque année</b><small>Réponse : Oui</small><span class="pill pill--success">Conforme</span></button>
+                <button class="answer" type="button" aria-pressed="false" data-expected="Oui" data-req="Politique interne, localisation des données" data-next="Rien à faire : la réponse correspond à votre exigence."><b>Données hébergées dans l’UE</b><small>Réponse : Oui, Irlande</small><span class="pill pill--success">Conforme</span></button>
+                <button class="answer" type="button" aria-pressed="false" data-expected="Aucune, réponse libre" data-req="DORA, article 30" data-next="Un analyste lit la réponse et conclut."><b>Sous-traitants qui accèdent aux données</b><small>Réponse : Deux, liste jointe</small><span class="pill pill--violet">À examiner</span></button>
+                <button class="answer" type="button" aria-pressed="false" data-expected="Oui, pour tous les accès" data-req="ISO 27001 A.8.5, authentification" data-next="Demander une remédiation ou accepter une exception."><b>Double authentification des administrateurs</b><small>Réponse : Non, prévue au prochain trimestre</small><span class="pill pill--danger">Écart</span></button>
+              </div>
+              <div class="panel">
+                <h2 class="panel-title" data-a="title">Double authentification des administrateurs</h2>
+                <dl class="kv">
+                  <div><dt>Réponse attendue</dt><dd data-a="expected">Oui, pour tous les accès</dd></div>
+                  <div><dt>Exigence</dt><dd data-a="req">ISO 27001 A.8.5, authentification</dd></div>
+                  <div><dt>Résultat</dt><dd><span class="pill pill--danger" data-a="pill">Écart</span></dd></div>
+                </dl>
+                <p class="panel-sub" data-a="next">Demander une remédiation ou accepter une exception.</p>
+              </div>
+            </div>
+
+            <div class="scene" role="tabpanel" id="demo-s3" aria-labelledby="demo-t3" tabindex="0">
+              <div class="panel">
+                <span class="pill pill--danger" style="align-self:flex-start">Écart</span>
+                <h2 class="panel-title">Double authentification des administrateurs : que décidez-vous ?</h2>
+                <div class="choice">
+                  <button class="chip" type="button" data-decide="fix" aria-pressed="true">Demander une remédiation</button>
+                  <button class="chip" type="button" data-decide="accept" aria-pressed="false">Accepter une exception</button>
+                </div>
+                <dl class="kv" data-fields></dl>
+              </div>
+              <div class="panel">
+                <h2 class="panel-title">Et ensuite</h2>
+                <ul data-after style="display:grid;gap:14px"></ul>
+              </div>
+            </div>
+
+            <div class="scene" role="tabpanel" id="demo-s4" aria-labelledby="demo-t4" tabindex="0">
+              <div class="ask"><div class="panel">
+                <p class="panel-sub">Votre assistant IA, Claude ou ChatGPT, connecté à OAXY TPRM</p>
+                <div class="ask-log" data-log></div>
+                <div class="ask-list" data-asks>
+                  <button class="chip" type="button">Quels fournisseurs critiques ont un écart ouvert ?</button>
+                  <button class="chip" type="button">Résume l’évaluation de Paylume</button>
+                  <button class="chip" type="button">Crée une remédiation pour Paylume</button>
+                </div>
+              </div></div>
+            </div>
+
+          </div>
         </div>
-        <div class="vendor" style="--x:33%;--y:90%;--d:1.4s" data-mobile="off">
-          <div class="vendor-head"><span class="vendor-ico"><svg><use href="#i-card"/></svg></span><b>Paiement</b><em class="t1">Tier 1</em></div>
-          <div class="status"><span class="s-violet">Analyse en cours</span><span class="s-amber">Exception acceptée</span><span class="s-blue">Revue le 30 nov.</span></div>
-        </div>
-        <div class="vendor" style="--x:69%;--y:10%;--d:2.1s;--mx:73%;--my:11%">
-          <div class="vendor-head"><span class="vendor-ico"><svg><use href="#i-app"/></svg></span><b>Éditeur SaaS</b><em class="t2">Tier 2</em></div>
-          <div class="status"><span class="s-green">Veille active</span><span class="s-red">Alerte sous-traitant</span><span class="s-amber">Risque créé</span></div>
-        </div>
-        <div class="vendor" style="--x:88%;--y:45%;--d:1s" data-mobile="off">
-          <div class="vendor-head"><span class="vendor-ico"><svg><use href="#i-server"/></svg></span><b>Infogérance</b><em class="t1">Tier 1</em></div>
-          <div class="status"><span class="s-blue">Réévaluation planifiée</span><span class="s-blue">Questionnaire envoyé</span><span class="s-violet">Réponses reçues</span></div>
-        </div>
-        <div class="vendor" style="--x:83%;--y:86%;--d:2.6s;--mx:73%;--my:89%">
-          <div class="vendor-head"><span class="vendor-ico"><svg><use href="#i-spark"/></svg></span><b>IA générative</b><em class="t2">Tier 2</em></div>
-          <div class="status"><span class="s-violet">Exposition IA évaluée</span><span class="s-red">Écart détecté</span><span class="s-amber">Remédiation en cours</span></div>
-        </div>
-        </div>
+        <p class="demo-note">Cliquez dans la démonstration pour la prendre en main.</p>
       </div>
     </div>
   </section>
 
   <div class="band">
     <div class="wrap frameworks-strip">
-      <p>Conçu pour les textes que votre régulateur vous demande de respecter</p>
+      <p>Conçu pour les textes et les normes qui encadrent vos fournisseurs</p>
       <ul aria-label="Référentiels couverts">
         <li>DORA</li>
         <li>NIS2</li>
         <li>RGPD</li>
         <li>AI Act</li>
-        <li>ISO 27001<small>références</small></li>
+        <li>ISO 27001</li>
+        <li>IEC 62443</li>
       </ul>
     </div>
   </div>
@@ -468,7 +547,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
             <p>Données traitées, criticité, exposition à l’IA, sous-traitants. Le niveau de risque se calcule tout seul et fixe la fréquence de réévaluation.</p>
           </div>
           <div class="tile-visual tile-visual--fade">
-            <img src="assets/capture-registre.webp" width="1600" height="955" loading="lazy"
+            <img src="assets/capture-registre.webp" width="1600" height="965" loading="lazy"
               alt="Registre des fournisseurs dans OAXY TPRM avec tier, statut d’évaluation, prochaine réévaluation et responsable. Données fictives.">
           </div>
         </article>
@@ -480,11 +559,11 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
             <p>Votre fournisseur répond en ligne et dépose ses preuves. Relances automatiques avant et après l’échéance.</p>
           </div>
           <div class="mock" aria-label="Exemple de questionnaire envoyé, données fictives">
-            <div class="mock-row"><span class="mock-title">Questionnaire sécurité 2026</span><span class="pill pill--accent">Envoyé</span></div>
+            <div class="mock-row"><span class="mock-title">Questionnaire sécurité</span><span class="pill pill--accent">Envoyé</span></div>
             <span class="mock-sub">Paylume · Tier 1</span>
             <div class="progress" aria-hidden="true"><i></i></div>
-            <div class="mock-row"><span class="mock-sub">18 réponses sur 24</span><span class="mock-sub">Échéance 30 nov.</span></div>
-            <div class="link-box"><svg aria-hidden="true"><use href="#i-lock"/></svg><span>Lien personnel · expire le 30 nov. 2026 · révocable</span></div>
+            <div class="mock-row"><span class="mock-sub">18 réponses sur 24</span><span class="mock-sub">Échéance dans 12 jours</span></div>
+            <div class="link-box"><svg aria-hidden="true"><use href="#i-lock"/></svg><span>Lien personnel, révocable</span></div>
           </div>
         </article>
 
@@ -492,11 +571,12 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
           <div class="tile-copy">
             <p class="eyebrow">Votre assistant IA</p>
             <h3>Interrogez OAXY depuis Claude ou ChatGPT</h3>
-            <p>OAXY n’intègre aucune IA. Vous connectez l’assistant de votre choix, et chaque modification passe par votre confirmation.</p>
+            <p>OAXY n’intègre aucune IA : vous connectez votre propre assistant, et chaque modification passe par votre confirmation. OAXY TPRM figure dans l’annuaire de connecteurs de Claude.</p>
+            <a class="link-arrow" href="/assistant-ia">Voir comment le connecter<svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
           <div class="chat" aria-label="Exemple d’échange avec un assistant, données fictives">
             <p class="bubble bubble--me">Quels fournisseurs critiques ont une réévaluation en retard ?</p>
-            <p class="bubble bubble--ai">Deux fournisseurs de tier 1 : <b>Helixa Support</b>, prévue le 22 mai 2025, et <b>Paylume</b>, prévue le 10 sept. 2025.</p>
+            <p class="bubble bubble--ai">Deux fournisseurs de tier 1 : <b>Nuvexa Cloud</b>, en retard de 12 jours, et <b>Helioport Télécom</b>, en retard de 3 jours.</p>
             <p class="bubble-meta"><svg aria-hidden="true"><use href="#i-link"/></svg>Source : OAXY TPRM · lecture seule</p>
           </div>
         </article>
@@ -505,11 +585,11 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
           <div class="tile-copy">
             <p class="eyebrow">Analyse</p>
             <h3>Chaque réponse confrontée à vos exigences</h3>
-            <p>Les réponses sont comparées à la réponse attendue. Les écarts, les réponses vagues et les manques ressortent immédiatement, section par section.</p>
+            <p>Les réponses sont comparées à la réponse attendue. Les écarts, les réponses à examiner et les manques ressortent, section par section.</p>
           </div>
           <div class="tile-visual tile-visual--fade">
-            <img src="assets/capture-evaluation.webp" width="1800" height="1135" loading="lazy"
-              alt="Évaluation d’un fournisseur dans OAXY TPRM : réponses, écarts, conformité par section, statut et accès du fournisseur. Données fictives.">
+            <img src="assets/capture-evaluation.webp" width="1600" height="660" loading="lazy"
+              alt="Évaluation d’un fournisseur dans OAXY TPRM : conformité par section, avec les réponses conformes, en écart et à examiner. Données fictives.">
           </div>
         </article>
 
@@ -520,7 +600,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
             <p>Un risque est proposé dès qu’une exigence est conclue non conforme. Cotation, traitement et propriétaire, sur votre propre matrice.</p>
           </div>
           <div class="tile-visual tile-visual--pad">
-            <img src="assets/capture-risques.webp" width="1400" height="569" loading="lazy"
+            <img src="assets/capture-risques.webp" width="1500" height="801" loading="lazy"
               alt="Cartographie des risques fournisseurs dans OAXY TPRM : matrice impact et vraisemblance, risques ouverts par niveau. Données fictives.">
           </div>
         </article>
@@ -531,10 +611,12 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
             <h3>Ce qui arrive à vos fournisseurs, chaque jour</h3>
             <p>Fuites de données connues, vulnérabilités exploitées, certificats, configuration e-mail et actualités cyber, y compris chez leurs sous-traitants.</p>
           </div>
-          <div class="tile-visual tile-visual--pad">
-            <img src="assets/capture-veille.webp" width="1400" height="508" loading="lazy"
-              alt="Page Veille d’OAXY TPRM : actualités et vulnérabilités exploitées concernant les sous-traitants d’un fournisseur. Données fictives.">
-          </div>
+          <ul class="feed" aria-label="Exemple de veille, données fictives">
+            <li><b>Fuite de données connue</b><small>Kalydo RH</small><span class="pill pill--danger">Critique</span></li>
+            <li><b>Vulnérabilité exploitée</b><small>Nuvexa Cloud, chez un sous-traitant</small><span class="pill pill--danger">Critique</span></li>
+            <li><b>Certificat expirant dans 12 jours</b><small>Paylume</small><span class="pill pill--warning">À suivre</span></li>
+            <li><b>Actualité cyber sur votre fournisseur</b><small>Orbiscan Data</small><span class="pill pill--accent">Information</span></li>
+          </ul>
         </article>
       </div>
     </section>
@@ -549,7 +631,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
       <ol class="steps">
         <li><h3>Cartographier</h3><p>Registre des fournisseurs, données traitées, exposition à l’IA. Tiering automatique selon votre grille.</p></li>
         <li><h3>Évaluer</h3><p>Questionnaire envoyé par lien unique. Chaque réponse est comparée à la réponse attendue.</p></li>
-        <li class="key"><h3>Analyser</h3><p>Les réponses vagues, incohérentes ou manquantes sont repérées et confrontées aux sources publiques.</p><span class="badge">L’IA prépare, l’expert valide</span></li>
+        <li class="key"><h3>Analyser</h3><p>Les écarts et les réponses à examiner ressortent. L’analyste les recoupe avec les preuves et les sources publiques.</p><span class="badge">Un expert conclut, pas une IA</span></li>
         <li><h3>Suivre</h3><p>Remédiations, exceptions et réévaluations planifiées selon le niveau de criticité.</p></li>
       </ol>
     </section>
@@ -566,12 +648,12 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
           </div>
           <ul class="checks">
             <li><svg aria-hidden="true"><use href="#i-check"/></svg><p><b>Votre questionnaire Excel</b>, importé et rattaché automatiquement à vos exigences.</p></li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg><p><b>Vos référentiels</b> : ISO 27001, DORA, politiques internes.</p></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><p><b>Vos référentiels</b> et politiques internes, ou ceux de la bibliothèque OAXY : ISO 27001, DORA, NIS2, AI Act et sécurité industrielle, aligné sur IEC 62443.</p></li>
             <li><svg aria-hidden="true"><use href="#i-check"/></svg><p><b>Votre grille de tiering</b> et vos propres statuts de suivi.</p></li>
           </ul>
         </div>
         <figure class="framed" style="margin:0">
-          <img src="assets/capture-exceptions.webp" width="1800" height="716" loading="lazy"
+          <img src="assets/capture-exceptions.webp" width="1700" height="507" loading="lazy"
             alt="Liste des exceptions dans OAXY TPRM : exigence, fournisseur, statut, propriétaire du risque, échéance et prochaine revue. Données fictives.">
         </figure>
       </div>
@@ -602,9 +684,9 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
         <li><svg aria-hidden="true"><use href="#i-pin"/></svg><h3>Hébergement européen</h3><p>Serveurs à Amsterdam, base de données à Francfort, documents à Paris.</p></li>
         <li><svg aria-hidden="true"><use href="#i-lock"/></svg><h3>Chiffrement</h3><p>Connexions en TLS 1.2 ou 1.3. Chaque document chiffré en AES-256 par OAXY avant stockage.</p></li>
         <li><svg aria-hidden="true"><use href="#i-key"/></svg><h3>Double authentification et SSO</h3><p>Exigibles pour toute votre entreprise. Connexion avec Microsoft Entra ID.</p></li>
-        <li><svg aria-hidden="true"><use href="#i-user"/></svg><h3>Support sur autorisation</h3><p>L’équipe OAXY n’accède à vos données que si vous l’autorisez, pour une durée limitée et tracée.</p></li>
+        <li><svg aria-hidden="true"><use href="#i-user"/></svg><h3>Accès sur votre autorisation</h3><p>L’équipe OAXY n’accède à vos données qu’avec votre accord, révocable à tout moment. Chaque action est tracée.</p></li>
         <li><svg aria-hidden="true"><use href="#i-layers"/></svg><h3>Données cloisonnées</h3><p>Chaque client est isolé des autres, et des tests automatisés le vérifient à chaque version.</p></li>
-        <li><svg aria-hidden="true"><use href="#i-chip"/></svg><h3>Aucune IA intégrée</h3><p>Vos données n’entraînent aucun modèle et ne sont envoyées à aucun fournisseur d’IA.</p></li>
+        <li><svg aria-hidden="true"><use href="#i-chip"/></svg><h3>Aucune IA intégrée</h3><p>OAXY n’envoie vos données à aucun fournisseur d’IA. Connecter votre propre assistant reste votre choix.</p></li>
       </ul>
       <div class="secu-foot">
         <p class="note">Mis à jour en continu sur notre centre de confiance</p>
@@ -637,7 +719,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
           <h3>Licence OAXY TPRM</h3>
           <p>Vos équipes pilotent elles-mêmes, avec votre méthode.</p>
           <ul>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Vos équipes pilotent elles-mêmes</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Vos utilisateurs, vos rôles, vos validateurs</li>
             <li><svg aria-hidden="true"><use href="#i-check"/></svg>Votre méthode reprise telle quelle</li>
             <li><svg aria-hidden="true"><use href="#i-check"/></svg>Accompagnement au démarrage</li>
           </ul>
@@ -712,42 +794,158 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
   </div>
 </footer>
 <script>
-// Illustration de l'ouverture : trace un fil entre OAXY (centre) et chaque fournisseur, recalculé quand la taille change.
+// Démonstration de l'ouverture : quatre écrans joués en boucle tant qu'ils sont visibles.
+// Dès que le visiteur clique dans la démonstration, la lecture s'arrête et il garde la main.
 (() => {
-  const orbit = document.querySelector("[data-orbit]")
-  if (!orbit) return
-  const core = orbit.querySelector(".orbit-hub img")
-  const vendors = [...orbit.querySelectorAll(".vendor")]
-  const wires = vendors.map((_, i) => {
-    const wire = document.createElement("i")
-    wire.className = "wire"
-    wire.setAttribute("aria-hidden", "true")
-    wire.style.setProperty("--i", i)
-    wire.appendChild(document.createElement("b"))
-    orbit.prepend(wire)
-    return wire
-  })
-  const layout = () => {
-    const box = orbit.getBoundingClientRect()
-    const hub = core.getBoundingClientRect()
-    const hx = hub.left + hub.width / 2 - box.left
-    const hy = hub.top + hub.height / 2 - box.top
-    vendors.forEach((vendor, i) => {
-      const wire = wires[i]
-      const r = vendor.getBoundingClientRect()
-      if (!r.width) { wire.style.display = "none"; return }
-      const dx = r.left + r.width / 2 - box.left - hx
-      const dy = r.top + r.height / 2 - box.top - hy
-      wire.style.display = ""
-      wire.style.left = hx + "px"
-      wire.style.top = hy + "px"
-      wire.style.width = Math.hypot(dx, dy) + "px"
-      wire.style.transform = "rotate(" + Math.atan2(dy, dx) + "rad)"
-    })
+  const demo = document.querySelector("[data-demo]")
+  if (!demo) return
+  const $ = (s, root = demo) => root.querySelector(s)
+  const $$ = (s, root = demo) => [...root.querySelectorAll(s)]
+  const tabs = $$(".demo-tab"), scenes = $$(".scene"), toggle = $("[data-toggle]")
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches
+  const DURATIONS = [7000, 8500, 9000, 9000]
+  let current = 0, playing = false, wanted = !calm, visible = false, timers = []
+  const later = (fn, ms) => timers.push(setTimeout(fn, ms))
+  const clear = () => { timers.forEach(clearTimeout); timers = [] }
+  const press = (group, on) => group.forEach(b => b.setAttribute("aria-pressed", String(b === on)))
+
+  // 1. Classer : le critère le plus risqué fixe le tier
+  const TIERS = {
+    1: ["Tier 1", "Critique", "Complet", "Tous les ans", "--danger"],
+    2: ["Tier 2", "Important", "Intermédiaire", "Tous les 2 ans", "--warning"],
+    3: ["Tier 3", "Standard", "Allégé", "Tous les 3 ans", "--success"],
   }
-  layout()
-  if ("ResizeObserver" in window) new ResizeObserver(layout).observe(orbit)
-  else addEventListener("resize", layout)
+  const crits = $$("[data-crit]").map(f => $$(".chip", f))
+  const classify = (c, i) => {
+    press(crits[c], crits[c][i])
+    const [name, label, q, r, color] = TIERS[Math.min(...crits.map(g => +g.find(b => b.getAttribute("aria-pressed") === "true").dataset.tier))]
+    $("[data-tiername]").textContent = name
+    $("[data-tierlabel]").textContent = label
+    $("[data-tierq]").textContent = q
+    $("[data-tierr]").textContent = r
+    $("[data-tierbox]").style.setProperty("--c", `var(${color})`)
+  }
+  crits.forEach((group, c) => group.forEach((b, i) => b.addEventListener("click", () => classify(c, i))))
+
+  // 2. Analyser : chaque réponse face à la réponse attendue
+  const answers = $$(".answer")
+  const openAnswer = a => {
+    press(answers, a)
+    $('[data-a="title"]').textContent = $("b", a).textContent
+    $('[data-a="expected"]').textContent = a.dataset.expected
+    $('[data-a="req"]').textContent = a.dataset.req
+    $('[data-a="next"]').textContent = a.dataset.next
+    const pill = $('[data-a="pill"]'), from = $(".pill", a)
+    pill.className = from.className
+    pill.textContent = from.textContent
+  }
+  answers.forEach(a => a.addEventListener("click", () => openAnswer(a)))
+  openAnswer(answers[3])
+
+  // 3. Décider : remédiation ou exception
+  const DECISIONS = {
+    fix: {
+      fields: [["Action demandée", "Activer la double authentification"], ["Responsable", "Paylume, équipe sécurité"], ["Échéance", "Sous 60 jours"]],
+      after: ["Paylume reçoit la demande et y répond par son lien sécurisé.", "Vous êtes alerté si l’échéance est dépassée.", "Vous vérifiez la preuve avant de clôturer."],
+    },
+    accept: {
+      fields: [["Justification", "Service indispensable au paiement"], ["Mesure compensatoire", "Accès limités et journalisés"], ["Propriétaire du risque", "Directeur financier"], ["Échéance", "Dans 6 mois"]],
+      after: ["Un validateur accepte ou refuse l’exception.", "Elle revient en revue tous les 3 mois.", "À l’échéance, l’écart doit être de nouveau décidé."],
+    },
+  }
+  const choices = $$("[data-decide]")
+  const el = (tag, text, cls) => { const n = document.createElement(tag); if (text) n.textContent = text; if (cls) n.className = cls; return n }
+  const decide = key => {
+    press(choices, choices.find(b => b.dataset.decide === key))
+    $("[data-fields]").replaceChildren(...DECISIONS[key].fields.map(([k, v]) => { const d = el("div"); d.append(el("dt", k), el("dd", v)); return d }))
+    $("[data-after]").replaceChildren(...DECISIONS[key].after.map(t => {
+      const li = el("li", "", "done")
+      li.innerHTML = '<svg aria-hidden="true"><use href="#i-check"/></svg>'
+      li.append(el("span", t))
+      return li
+    }))
+  }
+  choices.forEach(b => b.addEventListener("click", () => decide(b.dataset.decide)))
+  decide("fix")
+
+  // 4. Interroger : l'assistant du visiteur, connecté à OAXY
+  const REPLIES = [
+    ["Un fournisseur critique a un écart ouvert : Paylume. Ses administrateurs n’ont pas encore la double authentification.", "Source : évaluation de Paylume dans OAXY TPRM"],
+    ["Quatre réponses analysées : deux conformes, une à examiner sur les sous-traitants, un écart sur la double authentification. Une remédiation est attendue sous 60 jours.", "Source : évaluation de Paylume dans OAXY TPRM"],
+    ["Voici l’aperçu : « Activer la double authentification », responsable Paylume, sous 60 jours. Je l’enregistre dans OAXY si vous confirmez.", "Rien n’est modifié sans votre confirmation"],
+  ]
+  const asks = $$("[data-asks] .chip"), log = $("[data-log]")
+  let reply = 0
+  const show = i => {
+    const p = el("p", REPLIES[i][0], "bubble bubble--ai")
+    const meta = el("p", "", "bubble-meta")
+    meta.innerHTML = '<svg aria-hidden="true"><use href="#i-link"/></svg>'
+    meta.append(REPLIES[i][1])
+    log.replaceChildren(log.firstChild, p, meta)
+  }
+  const ask = (i, instant) => {
+    clearTimeout(reply)
+    press(asks, asks[i])
+    log.replaceChildren(el("p", asks[i].textContent, "bubble bubble--me"))
+    if (instant || calm) return show(i)
+    const wait = el("p", "", "bubble bubble--ai")
+    wait.innerHTML = '<span class="typing" aria-label="Réponse en cours"><i></i><i></i><i></i></span>'
+    log.append(wait)
+    reply = setTimeout(() => show(i), 1100)
+  }
+  asks.forEach((b, i) => b.addEventListener("click", () => ask(i)))
+  ask(0, true)
+
+  // Ce que joue chaque écran quand personne ne touche à rien
+  const PLAY = [
+    () => { crits.forEach((_, c) => classify(c, 0)); later(() => classify(0, 1), 1400); later(() => classify(1, 2), 3000); later(() => classify(2, 1), 4600) },
+    () => {
+      answers.forEach(a => a.classList.add("is-pending"))
+      answers.forEach((a, i) => later(() => { a.classList.remove("is-pending"); openAnswer(a) }, 400 + i * 1300))
+    },
+    () => { decide("fix"); later(() => decide("accept"), 4500) },
+    () => { ask(0); later(() => ask(2), 4600) },
+  ]
+
+  const go = (i, focus) => {
+    clear()
+    answers.forEach(a => a.classList.remove("is-pending"))
+    current = i
+    tabs.forEach((t, k) => { t.setAttribute("aria-selected", String(k === i)); t.tabIndex = k === i ? 0 : -1 })
+    scenes.forEach((s, k) => s.classList.toggle("is-on", k === i))
+    if (focus) tabs[i].focus()
+    if (!playing) return
+    demo.style.setProperty("--dur", DURATIONS[i] + "ms")
+    PLAY[i]()
+    later(() => go((i + 1) % tabs.length), DURATIONS[i])
+  }
+  const update = () => {
+    const next = wanted && visible && !document.hidden
+    toggle.setAttribute("aria-label", wanted ? "Mettre la démonstration en pause" : "Lire la démonstration")
+    $("use", toggle).setAttribute("href", wanted ? "#i-pause" : "#i-play")
+    if (next === playing) return
+    playing = next
+    demo.classList.toggle("is-playing", playing)
+    if (playing) go(current)
+    else { clear(); answers.forEach(a => a.classList.remove("is-pending")) }
+  }
+  const stop = () => { if (wanted) { wanted = false; update() } }
+
+  toggle.hidden = false
+  toggle.addEventListener("click", () => { wanted = !wanted; update() })
+  // Phase de capture : la lecture s'arrête avant que le clic n'agisse sur l'écran
+  $(".demo-window").addEventListener("click", stop, true)
+  tabs.forEach((t, i) => {
+    t.addEventListener("click", () => { stop(); go(i) })
+    t.addEventListener("keydown", e => {
+      const to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key]
+      if (to === undefined) return
+      e.preventDefault(); stop(); go((to + tabs.length) % tabs.length, true)
+    })
+  })
+  document.addEventListener("visibilitychange", update)
+  if ("IntersectionObserver" in window) new IntersectionObserver(([e]) => { visible = e.isIntersecting; update() }, { threshold: 0.35 }).observe($(".demo-window"))
+  update()
 })()
 </script>
 </body>
