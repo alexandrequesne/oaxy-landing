@@ -1,4 +1,10 @@
 /* Socle commun à toutes les pages d'oaxy.fr : couleurs, polices, boutons, menu et pied de page. */
+/* Polices hébergées avec le site (licence SIL OFL, dans assets/fonts) : aucun appel à un service extérieur. */
+@font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 400 700; font-display: swap; src: url(fonts/dm-sans.woff2) format('woff2'); }
+@font-face { font-family: 'Sora'; font-style: normal; font-weight: 600 700; font-display: swap; src: url(fonts/sora.woff2) format('woff2'); }
+@font-face { font-family: 'Syne'; font-style: normal; font-weight: 800; font-display: swap; src: url(fonts/syne-800.woff2) format('woff2'); }
+@font-face { font-family: 'DM Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/dm-mono-400.woff2) format('woff2'); }
+@font-face { font-family: 'DM Mono'; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/dm-mono-500.woff2) format('woff2'); }
 :root {
   --ink: #07070F;          /* fond sombre, noir du logo */
   --page: #FFFFFF;
