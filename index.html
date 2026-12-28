@@ -39,8 +39,8 @@
 .hero-lead { color: var(--text-2); font-size: clamp(17px, 1.5vw, 20px); max-width: 60ch; text-wrap: balance; }
 .ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
 .assurances { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; color: var(--text-2); }
-.assurances li { display: inline-flex; align-items: center; gap: 7px; }
-.assurances svg { width: 15px; height: 15px; color: var(--accent); flex: none; }
+.assurances li { display: inline-flex; align-items: flex-start; gap: 7px; line-height: 1.5; text-align: left; }
+.assurances svg { width: 15px; height: 15px; margin-top: 3px; color: var(--accent); flex: none; }
 
 /* Démonstration interactive de l'ouverture : quatre écrans d'OAXY TPRM recréés en HTML, joués automatiquement puis pilotés par le visiteur */
 .demo { background: linear-gradient(180deg, #DDE4FF 0%, #EEF1FF 100%); border: 1px solid rgba(61,90,254,.14); border-radius: 28px; padding: clamp(12px, 2.4vw, 32px); display: flex; flex-direction: column; gap: clamp(12px, 1.8vw, 22px); }
@@ -167,8 +167,8 @@
 .bubble--me { align-self: flex-end; background: var(--accent); color: #FFFFFF; border-bottom-right-radius: 4px; }
 .bubble--ai { align-self: flex-start; background: var(--page); color: var(--text); border: 1px solid var(--line); border-bottom-left-radius: 4px; box-shadow: var(--shadow); }
 .bubble--ai b { font-weight: 600; background: linear-gradient(transparent 60%, rgba(198,255,0,.8) 60%); }
-.bubble-meta { font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.04em; color: var(--text-3); display: flex; align-items: center; gap: 6px; }
-.bubble-meta svg { width: 13px; height: 13px; }
+.bubble-meta { font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.04em; color: var(--text-3); display: flex; align-items: flex-start; gap: 6px; line-height: 1.5; }
+.bubble-meta svg { flex: none; width: 13px; height: 13px; margin-top: 3px; }
 
 /* Méthode */
 .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; counter-reset: step; position: relative; }
@@ -311,7 +311,8 @@
           <a class="btn btn--ghost" href="#plateforme">Découvrir la plateforme</a>
         </div>
         <ul class="assurances" aria-label="Garanties">
-          <li><svg aria-hidden="true"><use href="#i-pin"/></svg>Conçu en France, 100 % de vos données hébergées dans l’UE</li>
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg>Conçu en France</li>
+          <li><svg aria-hidden="true"><use href="#i-lock"/></svg>100 % de vos données hébergées dans l’UE</li>
         </ul>
       </div>
 
