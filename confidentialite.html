@@ -14,10 +14,12 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@800&family=Sora:wght@700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="assets/legal.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@800&family=Sora:wght@600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/doc.css">
 </head>
 <body>
+
 <header class="nav band">
   <div class="wrap">
     <a class="brand" href="/" aria-label="OAXY TPRM, accueil">
@@ -26,36 +28,34 @@
       <span class="wordmark-tag">TPRM</span>
     </a>
     <nav class="nav-links" aria-label="Navigation principale">
-      <a href="/">Accueil</a>
-      <a class="btn btn--primary" href="mailto:contact@oaxy.fr">Nous écrire</a>
+      <a href="/#plateforme">Plateforme</a>
+      <a href="/#methode">Méthode</a>
+      <a href="/#offres">Offres</a>
+      <a href="/securite">Sécurité</a>
+      <a class="login" href="https://app.oaxy.fr/login">Se connecter</a>
+      <a class="btn btn--lime" href="mailto:contact@oaxy.fr?subject=OAXY%20TPRM%20%E2%80%94%20%C3%A9change">Prendre rendez-vous</a>
     </nav>
   </div>
 </header>
 
-<main class="band">
-  <article class="doc">
-    <header class="doc-head">
-      <span class="eyebrow">Données personnelles</span>
+<main id="top">
+  <div class="doc-hero band">
+    <div class="wrap">
+      <header class="doc-head">
+      <p class="eyebrow">Données personnelles</p>
       <h1>Politique de confidentialité</h1>
-      <p class="updated">Dernière mise à jour : 5 décembre 2026</p>
       <p class="intro">Cette politique explique quelles données personnelles OAXY Consulting traite sur le site oaxy.fr et dans la plateforme OAXY TPRM, pourquoi, combien de temps, avec quels prestataires, et comment exercer vos droits.</p>
-      <p class="lang-switch"><a href="/privacy" hreflang="en" lang="en">Read in English</a></p>
-    </header>
+        <p class="doc-meta"><span>Dernière mise à jour : 5 décembre 2026</span><a href="/privacy" hreflang="en" lang="en">Read in English</a></p>
+      </header>
+    </div>
+  </div>
 
-    <aside class="essentials" aria-labelledby="t-essentiel">
-      <h2 id="t-essentiel">L’essentiel</h2>
-      <ul>
-        <li>Le site oaxy.fr ne dépose aucun cookie et ne mesure pas l’audience.</li>
-        <li>Les données de la plateforme sont hébergées dans l’Union européenne (Amsterdam, Francfort, Paris).</li>
-        <li>Dans la plateforme, OAXY agit pour le compte de son client : les données lui appartiennent, OAXY ne les utilise pour rien d’autre, ne les vend pas et ne les fait analyser par aucune IA.</li>
-        <li>À la fin du contrat, le client peut exporter ses données ; elles sont ensuite supprimées sous 90 jours.</li>
-        <li><span>Une question, une demande d’accès ou de suppression : <a href="mailto:contact@oaxy.fr">contact@oaxy.fr</a>.</span></li>
-      </ul>
-    </aside>
-
-    <nav class="toc" aria-label="Sommaire">
-      <p>Sommaire</p>
-      <ol>
+  <div class="band">
+    <div class="wrap doc-layout">
+      <nav class="toc" aria-label="Sommaire">
+        <details open>
+          <summary>Sommaire</summary>
+          <ol>
         <li><a href="#responsable">Qui traite vos données</a></li>
         <li><a href="#site">Visite du site oaxy.fr</a></li>
         <li><a href="#contacts">Prospects et clients</a></li>
@@ -67,7 +67,21 @@
         <li><a href="#droits">Vos droits</a></li>
         <li><a href="#modifications">Modifications</a></li>
       </ol>
-    </nav>
+        </details>
+      </nav>
+      <article class="doc">
+    <aside class="essentials" aria-labelledby="t-essentiel">
+      <h2 id="t-essentiel">L’essentiel</h2>
+      <ul>
+        <li>Le site oaxy.fr ne dépose aucun cookie et ne mesure pas l’audience.</li>
+        <li>Les données de la plateforme sont hébergées dans l’Union européenne (Amsterdam, Francfort, Paris).</li>
+        <li>Dans la plateforme, OAXY agit pour le compte de son client : les données lui appartiennent, OAXY ne les utilise pour rien d’autre, ne les vend pas et ne les fait analyser par aucune IA.</li>
+        <li>À la fin du contrat, le client peut exporter ses données ; elles sont ensuite supprimées sous 90 jours.</li>
+        <li><span>Une question, une demande d’accès ou de suppression : <a href="mailto:contact@oaxy.fr">contact@oaxy.fr</a>.</span></li>
+      </ul>
+    </aside>
+
+    
 
     <section id="responsable" aria-labelledby="t-responsable">
       <h2 id="t-responsable">1. Qui traite vos données</h2>
@@ -191,21 +205,55 @@
       <h2 id="t-modifications">10. Modifications</h2>
       <p>Cette politique peut évoluer, par exemple lors de l’ajout d’un prestataire. La date de mise à jour figure en haut de la page. Les clients sont informés à l’avance de tout changement de prestataire touchant les données de la plateforme, conformément à l’accord de traitement.</p>
     </section>
-  </article>
+      </article>
+    </div>
+  </div>
 </main>
 
 <footer class="footer band">
   <div class="wrap">
-    <span>© 2026 OAXY Consulting · Paris</span>
-    <nav aria-label="Informations légales">
-      <a href="/securite">Sécurité</a>
-      <a href="/assistant-ia">Assistant IA</a>
-      <a href="/mentions-legales">Mentions légales</a>
-      <a href="/confidentialite" aria-current="page">Confidentialité</a>
-      <a href="/conditions">Conditions d’utilisation</a>
-      <a href="mailto:contact@oaxy.fr">contact@oaxy.fr</a>
-    </nav>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="/" aria-label="OAXY TPRM, accueil">
+          <img src="assets/logo.svg" alt="" width="30" height="30">
+          <span class="wordmark">OAXY</span>
+          <span class="wordmark-tag">TPRM</span>
+        </a>
+        <p>Le risque fournisseurs, sous contrôle. Évaluations pilotées par un expert, sur une plateforme hébergée en Europe.</p>
+      </div>
+      <nav aria-label="Plateforme">
+        <h4>Plateforme</h4>
+        <ul>
+          <li><a href="/#plateforme">Fonctionnalités</a></li>
+          <li><a href="/#methode">Méthode</a></li>
+          <li><a href="/#offres">Offres</a></li>
+          <li><a href="https://app.oaxy.fr/login">Se connecter</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Entreprise">
+        <h4>Entreprise</h4>
+        <ul>
+          <li><a href="mailto:contact@oaxy.fr">contact@oaxy.fr</a></li>
+          <li><a href="https://www.linkedin.com/in/alexandre-quesne-657b01139" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Confiance et informations légales">
+        <h4>Confiance</h4>
+        <ul>
+          <li><a href="/securite">Centre de confiance</a></li>
+          <li><a href="/assistant-ia">Connecteur assistant IA</a></li>
+          <li><a href="/confidentialite" aria-current="page">Confidentialité</a></li>
+          <li><a href="/conditions">Conditions d’utilisation</a></li>
+          <li><a href="/mentions-legales">Mentions légales</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 OAXY Consulting · Paris</span>
+      <span><i aria-hidden="true"></i>Conçu en France · 100 % de vos données hébergées dans l’UE</span>
+    </div>
   </div>
 </footer>
+<script src="assets/doc.js" defer></script>
 </body>
 </html>
