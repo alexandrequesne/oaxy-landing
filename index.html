@@ -30,6 +30,15 @@
 <style>
 /* Propre à la page d'accueil ; le socle commun est dans assets/site.css */
 /* Ouverture */
+/* Annonce sous le menu (masquée après sa date de fin, data-until) */
+.news { display: block; background: #DDE4FF; color: var(--text); text-decoration: none; font-size: 15px; line-height: 1.4; border-bottom: 1px solid rgba(61,90,254,.14); transition: background-color .15s ease; }
+.news[hidden] { display: none; }
+.news:hover { background: #CFD9FF; }
+.news .wrap { padding-block: 11px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2px 12px; text-align: center; }
+.news b { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--accent-2); white-space: nowrap; }
+.news svg { width: 16px; height: 16px; transition: transform .15s ease; }
+.news:hover svg { transform: translateX(3px); }
+@media (prefers-reduced-motion: reduce) { .news, .news svg { transition: none; } .news:hover svg { transform: none; } }
 .hero { position: relative; overflow: hidden; background: var(--page); color: var(--text); }
 .hero::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(70% 60% at 50% 0%, var(--sky), transparent 75%); }
 .hero .wrap { position: relative; z-index: 1; padding-block: clamp(36px, 4.4vw, 60px) clamp(32px, 4vw, 56px); display: flex; flex-direction: column; gap: clamp(32px, 3.4vw, 44px); }
@@ -299,6 +308,11 @@
     </nav>
   </div>
 </header>
+
+<a class="news band" href="/diagnostic-dora" data-until="2027-03-31">
+  <span class="wrap"><span>Registre DORA : prêt pour le 31 mars ?</span> <b>Faire le diagnostic gratuit<svg aria-hidden="true"><use href="#i-arrow"/></svg></b></span>
+</a>
+<script>(function(){var n=document.querySelector('.news');if(new Date()>new Date(n.dataset.until+'T23:59:59'))n.hidden=true})()</script>
 
 <main id="top">
   <section class="hero band" aria-labelledby="hero-title">
