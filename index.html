@@ -35,6 +35,8 @@
 .news[hidden] { display: none; }
 .news:hover { background: #CFD9FF; }
 .news .wrap { padding-block: 11px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2px 12px; text-align: center; }
+.news .wrap > span > span { margin-right: 4px; }
+@media (max-width: 360px) { .news { font-size: 14px; } }
 .news b { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--accent-2); white-space: nowrap; }
 .news svg { width: 16px; height: 16px; transition: transform .15s ease; }
 .news:hover svg { transform: translateX(3px); }
@@ -310,7 +312,7 @@
 </header>
 
 <a class="news band" href="/diagnostic-dora" data-until="2027-03-31">
-  <span class="wrap"><span>Registre DORA : prêt pour le 31 mars ?</span> <b>Faire le diagnostic gratuit<svg aria-hidden="true"><use href="#i-arrow"/></svg></b></span>
+  <span class="wrap"><span><span aria-hidden="true">👀</span> Registre DORA : prêt pour le 31 mars ?</span> <b>Faire le diagnostic gratuit<svg aria-hidden="true"><use href="#i-arrow"/></svg></b></span>
 </a>
 <script>(function(){var n=document.querySelector('.news');if(new Date()>new Date(n.dataset.until+'T23:59:59'))n.hidden=true})()</script>
 
